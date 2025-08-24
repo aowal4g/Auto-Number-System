@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      table{
+        border-collapse: collapse;
+      }
+      th,td{
+        padding: 8px;
+        border: 1px solid black;
+        text-align: center;
+      }
+      th{
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+      <center>
+        <h1>Auto Number System</h1>
+        <hr/>
+        <table id="myTable">
+          <thead>
+            <tr>
+              <th>Sr_No</th>
+              <th>T_Name</th>
+              <th>Address</th>
+              <th>Contact No</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A</td>
+              <td>111</td>
+              <td>dk</td>
+            </tr>
+            <tr>
+              <td>B</td>
+              <td>221</td>
+              <td>rk</td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>111</td>
+              <td>dk</td>
+            </tr>
+            <tr>
+              <td>B</td>
+              <td>221</td>
+              <td>rk</td>
+            </tr>
+          </tbody>
+
+        </table>
+      </center>
+
+
+      <script>
+            var table=document.getElementById('myTable');
+            var rows=table.getElementsByTagName('tr');
+            var seq=1;
+            for(var i=1;i<rows.length;i++){
+                var cell=document.createElement('td');
+                cell.textContent=seq++;
+                rows[i].insertBefore(cell,rows[i].firstChild);
+            }
+        </script>
+
+  </body>
+</html>
